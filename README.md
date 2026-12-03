@@ -43,6 +43,6 @@
 
 <p>
   <a href="https://leetcode.com/u/amith502/">
-    <img src="https://leetcard.jacoblin.cool/amith502?theme=light&font=Source%20Sans%20Pro&ext=contest" alt="LeetCode stats for amith502" width="460"/>
+    <img src="https://leetcard.jacoblin.cool/amith502?theme=light&font=Source%20Sans%20Pro&ext=contest&hide=ranking" alt="LeetCode stats for amith502" width="460"/>
   </a>
 </p>
